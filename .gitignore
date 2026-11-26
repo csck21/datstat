@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.pyc
+.DS_Store
+Thumbs.db
+
+# local DuckDB warehouse (pipeline)
+*.duckdb
+*.duckdb.wal
+
+# warehouse export used when switching DuckDB versions
+data/warehouse_export/
+
+# old code kept locally, not published
+_archive/

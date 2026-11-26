@@ -1,0 +1,64 @@
+{
+ "events": [
+  {
+   "id": "401",
+   "date": "2026-11-02T00:30Z",
+   "status": {
+    "type": {
+     "state": "post",
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "90",
+       "team": {
+        "abbreviation": "UTAH"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "100",
+       "team": {
+        "abbreviation": "LAL"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "402",
+   "date": "2026-11-03T00:30Z",
+   "status": {
+    "type": {
+     "state": "pre",
+     "shortDetail": "7:30 PM"
+    }
+   },
+   "competitions": [
+    {
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "abbreviation": "NY"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "abbreviation": "GS"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

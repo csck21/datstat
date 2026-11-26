@@ -1,0 +1,12 @@
+nba_api>=1.6.1
+pandas>=2.2.0
+numpy>=1.26.0
+jupyter>=1.0.0
+python-dotenv>=1.0.1
+kaggle>=1.6.17
+pyarrow>=16.0.0
+pytest>=8.0.0
+duckdb==1.5.6  # newest version MotherDuck supports; check before upgrading
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
